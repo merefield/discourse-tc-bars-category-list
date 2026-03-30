@@ -1,0 +1,7 @@
+en:
+  theme_metadata:
+    description: "Desktop-style categories list component for discourse-tc-bars."
+    settings:
+      show_muted_categories: "Show the muted categories section when the current user has muted categories."
+  header_title: "Categories"
+  no_categories: "No categories available"

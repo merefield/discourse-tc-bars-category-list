@@ -1,0 +1,13 @@
+{
+  "name": "Bars Category List",
+  "component": true,
+  "authors": "OpenAI",
+  "about_url": "https://github.com/merefield/discourse-tc-bars",
+  "license_url": "https://github.com/discourse/discourse-theme-skeleton/blob/main/LICENSE",
+  "learn_more": "Desktop-style category list component for discourse-tc-bars",
+  "theme_version": "0.1.0",
+  "minimum_discourse_version": null,
+  "maximum_discourse_version": null,
+  "assets": {},
+  "modifiers": {}
+}

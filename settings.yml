@@ -1,0 +1,5 @@
+show_muted_categories:
+  default: true
+  type: bool
+  description:
+    en: "Show the muted categories section when the current user has muted categories."
